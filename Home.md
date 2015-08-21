@@ -3,11 +3,11 @@
 This is the second project from [Ari Ugwu] (http://github.com/ariugwu) and hopes to improve on the C# Design Patterns course prototype.
 
 ## First Semester 
-### Week 1 - The Factory Method
+### Week 1 - Factory Pattern
 * Code:
 * Video:
 
-### Week 2 - Refactor and Code Craftsmanship
+### Week 2 - Context Object Pattern
 * Code:
 * Video:
 * Resource(s):
