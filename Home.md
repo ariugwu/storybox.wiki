@@ -2,21 +2,10 @@
 
 This is the second project from [Ari Ugwu] (http://github.com/ariugwu) and hopes to improve on the C# Design Patterns course prototype introduced in the [Mud-Z] (http://github.com/ariugwu/mudz) game.
 
-## First Semester 
-### Week 1 - Factory Pattern
-* Code: [ccc9587dc716795c08fdeeb092415de852ae5395] (https://github.com/ariugwu/storybox/tree/ccc9587dc716795c08fdeeb092415de852ae5395)
-* Video: [YouTube] (https://www.youtube.com/watch?v=6E0xRffXS0Y)
-* Resource(s):
- * Pattern Details: [Example from Code Project] (http://www.codeproject.com/Tips/737117/Factory-Pattern-Example-in-Csharp)
- * Pattern Kata: [Trello] (https://trello.com/b/06otOYJh/code-kata-c-factory-pattern-creational)
- * Project Structure: [David Fowl's Gist](https://gist.github.com/davidfowl/ed7564297c61fe9ab814)
-
-### Week 2 - Context Object Pattern
-* Code:
-* Video:
-* Resource(s):
- * Style Guide:
+## [First Semester] (https://github.com/ariugwu/storybox/wiki/First-Semester)
+We'll be working on a few patterns (Factory, Interpreter, Command, Context Object, Chain of Responsibility) which will allow us to write a pretty decent foundation for the application.  
  
 ## Second Semester
-
+Now that we have a solid foundation we'll expand into some of the nitty gritty business logic: Strategy, State, Flyweight, Adapter, Template, Singleton(?)).
+ 
 ## Summer School (aka - Bonus!)
