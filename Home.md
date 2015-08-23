@@ -6,6 +6,10 @@ This is the second project from [Ari Ugwu] (http://github.com/ariugwu) and hopes
 We'll be working on a few patterns (Factory, Interpreter, Command, Context Object, Chain of Responsibility) which will allow us to write a pretty decent foundation for the application.  
  
 ## Second Semester
-Now that we have a solid foundation we'll expand into some of the nitty gritty business logic: Strategy, State, Flyweight, Adapter, Template, Singleton(?)).
+Now that we have a solid foundation we'll expand into some of the nitty gritty business logic: Strategy, State, Flyweight, Adapter, Template and [Text] Resources, Singleton(?)).
  
 ## Summer School (aka - Bonus!)
+
+Here are some patterns that we'll implement and touch on lightly but wont really deep dive into: Iterator, Repository, Unit Of Work.
+
+The reason for this is you'll using frameworks which are built using these principles very closely in C#. We see the iterator constantly in LINQ, and repositories and units of work are inescapable in Entity Framework. We want to touch on the value of these approaches without reinventing any wheels.
