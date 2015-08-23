@@ -1,6 +1,6 @@
 # Welcome to the storybox wiki!
 
-This is the second project from [Ari Ugwu] (http://github.com/ariugwu) and hopes to improve on the C# Design Patterns course prototype.
+This is the second project from [Ari Ugwu] (http://github.com/ariugwu) and hopes to improve on the C# Design Patterns course prototype introduced in the [Mud-Z] (http://github.com/ariugwu/mudz) game.
 
 ## First Semester 
 ### Week 1 - Factory Pattern
