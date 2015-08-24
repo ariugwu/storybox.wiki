@@ -18,13 +18,13 @@
 * Resource(s):
  * Style Guide:
 
-### Week 4 - Command
+### Week 4 - Command Pattern
 * Code:
 * Video:
 * Resource(s):
  * Style Guide:
 
-### Week 5 - Chain of Responsibility
+### Week 5 - Chain of Responsibility Pattern
 * Code:
 * Video:
 * Resource(s):
