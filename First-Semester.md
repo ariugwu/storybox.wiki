@@ -3,8 +3,9 @@
 * Video: [YouTube] (https://www.youtube.com/watch?v=6E0xRffXS0Y)
 * Resource(s):
  * Pattern Details: [Example from Code Project] (http://www.codeproject.com/Tips/737117/Factory-Pattern-Example-in-Csharp)
- * Pattern Kata: [Trello] (https://trello.com/b/06otOYJh/code-kata-c-factory-pattern-creational)
+ * Pattern Kata: [Trello] (https://trello.com/b/06otOYJh/code-kata-c-factory-pattern-creational) | [Github] (https://github.com/ariugwu/FactoryPatternKata)
  * Project Structure: [David Fowl's Gist](https://gist.github.com/davidfowl/ed7564297c61fe9ab814)
+ * Vocab: Switch, Dictionary, Enum, Lazy<T>, Interface
 
 ### Week 2 - Interpreter Pattern
 * Code:
