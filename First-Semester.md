@@ -1,4 +1,5 @@
 ### Week 1 - Factory Pattern
+_It helps to start with a "thing". This will help to give our application an identity to drive context and brainstorming._
 * Code: [ccc9587dc716795c08fdeeb092415de852ae5395] (https://github.com/ariugwu/storybox/tree/ccc9587dc716795c08fdeeb092415de852ae5395)
 * Video: [YouTube] (https://www.youtube.com/watch?v=6E0xRffXS0Y)
 * Resource(s):
@@ -8,6 +9,7 @@
  * Vocab: Switch, Dictionary, Enum, Lazy<T>, Interface
 
 ### Week 2 - Interpreter Pattern
+_The next step in our critical thinking is to decide how user input will be translated into something our context can understand._
 * Code: [a753882eb37feec5bc36ec9af95685ea074c6873] (https://github.com/ariugwu/storybox/tree/a753882eb37feec5bc36ec9af95685ea074c6873)
 * Video: [YouTube] (https://www.youtube.com/watch?v=l8RDVPuuh3w)
 * Resource(s):
@@ -15,18 +17,21 @@
  * Vocab: Variable/Object Scope, 
 
 ### Week 3 - Context Object Pattern
+_A context is a container that logically groups related data. Usually aware of what it's currently doing and what it's already done (within reason). It provides a convenient (lightweight) object that can be passed between tiers and modules._
 * Code:
 * Video:
 * Resource(s):
  * Style Guide:
 
 ### Week 4 - State Pattern
+_A critical part of our context is the ability to tell what state it is currently in. This along with other metadata can be used to implicitly drive functionality._
 * Code:
 * Video:
 * Resource(s):
  * Style Guide:
 
 ### Week 5 - Chain of Responsibility Pattern
+_Lastly we want to give some basic flow to how our application moves input through the system. This canal system of locks and channels allows for well structured and extensible code._
 * Code:
 * Video:
 * Resource(s):
