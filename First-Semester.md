@@ -9,7 +9,7 @@
 
 ### Week 2 - Interpreter Pattern
 * Code: [a753882eb37feec5bc36ec9af95685ea074c6873] (https://github.com/ariugwu/storybox/tree/a753882eb37feec5bc36ec9af95685ea074c6873)
-* Video: [YouTube] (https://www.youtube.com/)
+* Video: [YouTube] (https://www.youtube.com/watch?v=l8RDVPuuh3w)
 * Resource(s):
  * Pattern Details: [Source Making] (https://sourcemaking.com/design_patterns/interpreter/c-sharp-dot-net)
  * Vocab: Variable/Object Scope, 
