@@ -6,7 +6,7 @@ This is the second teaching/learning project from [Ari Ugwu] (http://github.com/
 We'll be working on a few patterns (Factory, Context Object, Interpreter, State, Chain of Responsibility) which will allow us to write a pretty decent foundation for the application.  
  
 ## Second Semester
-Now that we have a solid foundation we'll expand into some of the nitty gritty business logic: Command, Strategy, Flyweight, Adapter, Template and [Text] Resources).
+Now that we have a solid foundation we'll expand into some of the nitty gritty business logic: Command, Strategy, Flyweight, Adapter, Template and [Text] Resources.
  
 ## Summer School (aka - Bonus!)
 
