@@ -20,7 +20,7 @@
 * Resource(s):
  * Style Guide:
 
-### Week 4 - Command Pattern
+### Week 4 - State Pattern
 * Code:
 * Video:
 * Resource(s):
