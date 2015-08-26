@@ -8,10 +8,11 @@
  * Vocab: Switch, Dictionary, Enum, Lazy<T>, Interface
 
 ### Week 2 - Interpreter Pattern
-* Code:
-* Video:
+* Code: [a753882eb37feec5bc36ec9af95685ea074c6873] (https://github.com/ariugwu/storybox/tree/a753882eb37feec5bc36ec9af95685ea074c6873)
+* Video: [YouTube] (https://www.youtube.com/)
 * Resource(s):
- * Style Guide:
+ * Pattern Details: [Source Making] (https://sourcemaking.com/design_patterns/interpreter/c-sharp-dot-net)
+ * Vocab: Variable/Object Scope, 
 
 ### Week 3 - Context Object Pattern
 * Code:
