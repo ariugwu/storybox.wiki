@@ -6,7 +6,7 @@ _It helps to start with a "thing". This will help to give our application an ide
  * Pattern Details: [Example from Code Project] (http://www.codeproject.com/Tips/737117/Factory-Pattern-Example-in-Csharp)
  * Pattern Kata: [Trello] (https://trello.com/b/06otOYJh/code-kata-c-factory-pattern-creational) | [Github] (https://github.com/ariugwu/FactoryPatternKata)
  * Project Structure: [David Fowler's Gist](https://gist.github.com/davidfowl/ed7564297c61fe9ab814)
- * Vocab: Switch, Dictionary, Enum, Lazy<T>, Interface, Abstract
+ * Vocab: Switch, Dictionary, Enum, Interface
 
 ### Week 2 - Interpreter Pattern
 _The next step in our critical thinking is to decide how user input will be translated into something our context can understand._
@@ -14,7 +14,7 @@ _The next step in our critical thinking is to decide how user input will be tran
 * Video: [YouTube] (https://www.youtube.com/watch?v=l8RDVPuuh3w)
 * Resource(s):
  * Pattern Details: [Source Making] (https://sourcemaking.com/design_patterns/interpreter/c-sharp-dot-net)
- * Vocab: Variable/Object Scope, 
+ * Vocab: Variable/Object Scope, Abstract
 
 ### Week 3 - Context Object Pattern
 _A context is a container that logically groups related data. Usually aware of what it's currently doing and what it's already done (within reason). It provides a convenient (lightweight) object that can be passed between tiers and modules._
@@ -36,3 +36,4 @@ _Lastly we want to give some basic flow to how our application moves input throu
 * Video:
 * Resource(s):
  * Style Guide:
+ * Vocab: Lazy<T>
