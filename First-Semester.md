@@ -6,7 +6,7 @@ _It helps to start with a "thing". This will help to give our application an ide
  * Pattern Details: [Example from Code Project] (http://www.codeproject.com/Tips/737117/Factory-Pattern-Example-in-Csharp)
  * Pattern Kata: [Trello] (https://trello.com/b/06otOYJh/code-kata-c-factory-pattern-creational) | [Github] (https://github.com/ariugwu/FactoryPatternKata)
  * Project Structure: [David Fowler's Gist](https://gist.github.com/davidfowl/ed7564297c61fe9ab814)
- * Vocab: Switch, Dictionary, Enum, Lazy<T>, Interface
+ * Vocab: Switch, Dictionary, Enum, Lazy<T>, Interface, Abstract
 
 ### Week 2 - Interpreter Pattern
 _The next step in our critical thinking is to decide how user input will be translated into something our context can understand._
