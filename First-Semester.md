@@ -21,7 +21,7 @@ _A context is a container that logically groups related data. Usually aware of w
 * Code:
 * Video:
 * Resource(s):
- * Pattern Details: (White Paper from Vanderbilt University) [http://www.cs.wustl.edu/~schmidt/PDF/Context-Object-Pattern.pdf]
+ * Pattern Details: [White Paper from Vanderbilt University] (http://www.cs.wustl.edu/~schmidt/PDF/Context-Object-Pattern.pdf)
  * Rant Talking Point(s):
    * [Barbara Oakley: "Learning How to Learn"] (https://www.youtube.com/watch?v=vd2dtkMINIw)
     * [Stop Treading Water: Learning to Learn] (https://yow.eventer.com/yow-2014-1222/stop-treading-water-learning-to-learn-by-edward-kmett-1750)
