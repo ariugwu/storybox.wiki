@@ -26,7 +26,7 @@ _A context is a container that logically groups related data. Usually aware of w
    * [Barbara Oakley: "Learning How to Learn"] (https://www.youtube.com/watch?v=vd2dtkMINIw)
     * [Stop Treading Water: Learning to Learn] (https://yow.eventer.com/yow-2014-1222/stop-treading-water-learning-to-learn-by-edward-kmett-1750)
     * [The Feynman Algorithm] (http://drtomcrick.com/2011/04/26/feynman-problem-solving-algorithm/)
-  * Vocabulary: [Property] (https://msdn.microsoft.com/en-us/library/x9fsa0sw.aspx)
+  * Vocabulary: [Property] (https://msdn.microsoft.com/en-us/library/x9fsa0sw.aspx), [Namespace] (http://stackoverflow.com/a/16092975)
 
 ### Week 4 - State Pattern
 _A critical part of our context is the ability to tell what state it is currently in. This along with other metadata can be used to implicitly drive functionality._
