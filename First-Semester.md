@@ -19,7 +19,7 @@ _The next step in our critical thinking is to decide how user input will be tran
 ### Week 3 - Context Object Pattern
 _A context is a container that logically groups related data. Usually aware of what it's currently doing and what it's already done (within reason). It provides a convenient (lightweight) object that can be passed between tiers and modules._
 * Code: [4a04833ede591c1342db4773b31844dbac374938] (https://github.com/ariugwu/storybox/tree/4a04833ede591c1342db4773b31844dbac374938)
-* Video:
+* Video:[YouTube] (https://www.youtube.com/watch?v=-H3nylcB1ro)
 * Resource(s):
  * Pattern Details: [White Paper from Vanderbilt University] (http://www.cs.wustl.edu/~schmidt/PDF/Context-Object-Pattern.pdf)
  * Rant Talking Point(s):
