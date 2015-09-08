@@ -33,7 +33,8 @@ _A critical part of our context is the ability to tell what state it is currentl
 * Code:
 * Video:
 * Resource(s):
- * Style Guide:
+ * Pattern Detail:
+ * Pattern Kata:
 
 ### Week 5 - Chain of Responsibility Pattern
 _Lastly we want to give some basic flow to how our application moves input through the system. This canal system of locks and channels allows for well structured and extensible code._
