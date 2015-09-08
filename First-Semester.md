@@ -35,11 +35,15 @@ _A critical part of our context is the ability to tell what state it is currentl
 * Resource(s):
  * Pattern Detail:
  * Pattern Kata:
+ * Musing: The _State_ pattern is very similar to the _Strategy_ pattern. Where they differ is that the _State_ pattern when changed should give the appearance that the context itself has changed classes. For example: A video game has a 'Menu' state and a 'Playing' state however the input device is the same. The buttons take on a totally different personality between the two states. One state is designed for option navigation and the other is for player control. Now when inside the game a different _strategy_ might be loaded in order to control a player differently in different scenarios. The 'attack' button may employ in different ways but it always attacks. When in the 'Menu' state you'd never expect the attack button to start firing missiles! 
 
 ### Week 5 - Chain of Responsibility Pattern
-_Lastly we want to give some basic flow to how our application moves input through the system. This canal system of locks and channels allows for well structured and extensible code._
+_Now we want to give some basic flow to how our application moves input through the system. This canal system of locks and channels allows for well structured and extensible code._
 * Code:
 * Video:
 * Resource(s):
  * Style Guide:
- * Vocab: Lazy<T>
+ * Vocab: Lazy<T>, Single responsibility principle
+
+### Week 6 - Facade Pattern
+_Lastly, let's give our context something of an API so that using it is less confusing. Moving forward we'll pay a lot of attention to keeping our API clean, and intuitive._
