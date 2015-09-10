@@ -43,7 +43,9 @@ _Now we want to give some basic flow to how our application moves input through 
 * Video:
 * Resource(s):
  * Style Guide:
- * Vocab: Lazy<T>, Single responsibility principle
+ * Rant Talking Point(s):
+   * [Saving Agile with BDD and Cucumber – Interview with Matt Wynne] (http://blog.fogcreek.com/saving-agile-with-bdd-and-cucumber-interview-with-matt-wynne/)
+ * Vocab: Lazy<T>, Single responsibility principle, [Accessibility Levels] (https://msdn.microsoft.com/en-us/library/ba0a1yw2.aspx)
 
 ### Week 6 - Facade Pattern
 _Lastly, let's give our context something of an API so that using it is less confusing. Moving forward we'll pay a lot of attention to keeping our API clean, and intuitive._
