@@ -30,8 +30,8 @@ _A context is a container that logically groups related data. Usually aware of w
 
 ### Week 4 - State Pattern
 _A critical part of our context is the ability to tell what state it is currently in. This along with other metadata can be used to implicitly drive functionality._
-* Code:
-* Video:
+* Code: [ebf53b109f21a45217ffd57b679afa287a866d0c] (https://github.com/ariugwu/storybox/tree/ebf53b109f21a45217ffd57b679afa287a866d0c)
+* Video: [YouTube] (https://www.youtube.com/watch?v=T-12cIGx1Vc)
 * Resource(s):
  * Pattern Detail: [DoFactory] (http://www.dofactory.com/net/state-design-pattern)
  * Pattern Kata:
