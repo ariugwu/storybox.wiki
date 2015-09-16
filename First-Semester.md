@@ -39,7 +39,7 @@ _A critical part of our context is the ability to tell what state it is currentl
 
 ### Week 5 - Chain of Responsibility Pattern
 _Now we want to give some basic flow to how our application moves input through the system. This canal system of locks and channels allows for well structured and extensible code._
-* Code:
+* Code: [8fa01cff4e7d51cd287a593a30c38cfcd9ae5763] (https://github.com/ariugwu/storybox/tree/8fa01cff4e7d51cd287a593a30c38cfcd9ae5763)
 * Video:
 * Resource(s):
  * Style Guide:
@@ -52,4 +52,4 @@ _Lastly, let's give our context something of an API so that using it is less con
 * Code:
 * Video:
 * Resource(s):
- * Vocab: Lazy<T>, Single responsibility principle
+ * Vocab: Lazy<T>, Single responsibility principle, virtual, technical debt
