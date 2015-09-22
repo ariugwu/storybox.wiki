@@ -40,7 +40,7 @@ _A critical part of our context is the ability to tell what state it is currentl
 ### Week 5 - Chain of Responsibility Pattern
 _Now we want to give some basic flow to how our application moves input through the system. This canal system of locks and channels allows for well structured and extensible code._
 * Code: [8fa01cff4e7d51cd287a593a30c38cfcd9ae5763] (https://github.com/ariugwu/storybox/tree/8fa01cff4e7d51cd287a593a30c38cfcd9ae5763)
-* Video:
+* Video: [YouTube] (https://www.youtube.com/watch?v=_DCAErKmDmo)
 * Resource(s):
  * Style Guide:
  * Rant Talking Point(s):
@@ -52,4 +52,5 @@ _Lastly, let's give our context something of an API so that using it is less con
 * Code:
 * Video:
 * Resource(s):
- * Vocab: Process Flow Diagram, Business Process Diagram
+ * Musing(s):  
+ * Vocab: Process Flow Diagram, Business Process Diagram, [Open / Closed Principle] (http://joelabrahamsson.com/a-simple-example-of-the-openclosed-principle/)
