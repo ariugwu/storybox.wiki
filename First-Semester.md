@@ -52,5 +52,5 @@ _Lastly, let's give our context something of an API so that using it is less con
 * Code:
 * Video:
 * Resource(s):
- * Musing(s):  
+ * Musing(s): We're starting to create something fairly 'opinionated'. I think this has a very special and well meaning definition in the software world. Ideally it means that you give up some creative freedom in exchange for built in functionality, solid architecture, and some level of abstraction from lower level programming. This 'buy in' is a big part of what makes programming in C# (or any high level language) so productive. Especially in MS frameworks stacked on stop of .NET (i.e. WCF, MVC, WebAPI, MEF, etc). We don't have to *really* understand the code running close to the metal. We can appreciate and digest as we go. This allows us to be productive on day one. Design patterns are opinionated in this way, and OOP to a lesser extent. So hopefully as we close out on the facade pattern what you've gained is an opinionated approach to starting off a project with good architecture.
  * Vocab: Process Flow Diagram, Business Process Diagram, [Open / Closed Principle] (http://joelabrahamsson.com/a-simple-example-of-the-openclosed-principle/)
