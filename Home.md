@@ -6,7 +6,7 @@ If you're interested in more advanced topics please see the [Advanced Branch] (h
 ## [First Semester] (https://github.com/ariugwu/storybox/wiki/First-Semester)
 We'll be working on a few patterns (Factory, Context Object, Interpreter, State, Facade, Chain of Responsibility) which will allow us to write a pretty decent foundation for the application.  
  
-## Second Semester
+## [Second Semester] (https://github.com/ariugwu/storybox/wiki/Second-Semester)
 Now that we have a solid foundation we'll expand into some of the nitty gritty business logic: Command, Strategy, Flyweight, Adapter, Template and [Text] Resources.
  
 ## Summer School (aka - Bonus!)
